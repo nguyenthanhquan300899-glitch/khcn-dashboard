@@ -1,0 +1,90 @@
+{
+  "v": 1,
+  "mode": "omelette",
+  "root": "project/",
+  "title": "Red dashboard interface design",
+  "entry": "Quan ly nhiem vu.dc.html",
+  "pages": [
+    {
+      "path": "Quan ly nhiem vu.dc.html",
+      "title": "Quan ly nhiem vu",
+      "kind": "page"
+    },
+    {
+      "path": "Viec cua toi.dc.html",
+      "title": "Viec cua toi",
+      "kind": "page"
+    },
+    {
+      "path": "Quan ly ho so.dc.html",
+      "title": "Quan ly ho so",
+      "kind": "page"
+    },
+    {
+      "path": "Dashboard Dieu Hanh.dc.html",
+      "title": "Dashboard Dieu Hanh",
+      "kind": "page"
+    },
+    {
+      "path": "Dashboard Dieu Hanh -ban gop-.dc.html",
+      "title": "Dashboard Dieu Hanh -ban gop-",
+      "kind": "page"
+    },
+    {
+      "path": "uploads/qtkhcn-demo-theo-vai-tro (2)-c8086368.html",
+      "title": "QTKHCN · Demo theo vai trò",
+      "kind": "plain"
+    },
+    {
+      "path": "uploads/qtkhcn-demo-theo-vai-tro (2).html",
+      "title": "QTKHCN · Demo theo vai trò",
+      "kind": "plain"
+    },
+    {
+      "path": "uploads/qtkhcn-src.html",
+      "title": "QTKHCN · Demo theo vai trò",
+      "kind": "plain"
+    },
+    {
+      "path": "uploads/Red dashboard interface design (4)/Dashboard Dieu Hanh.dc.html",
+      "title": "Dashboard Dieu Hanh",
+      "kind": "page"
+    },
+    {
+      "path": "uploads/Red dashboard interface design (4)/uploads/qtkhcn-demo-theo-vai-tro (2)-c8086368.html",
+      "title": "QTKHCN · Demo theo vai trò",
+      "kind": "plain"
+    },
+    {
+      "path": "uploads/Red dashboard interface design (4)/uploads/qtkhcn-demo-theo-vai-tro (2).html",
+      "title": "QTKHCN · Demo theo vai trò",
+      "kind": "plain"
+    },
+    {
+      "path": "uploads/Red dashboard interface design (4)/uploads/qtkhcn-src.html",
+      "title": "QTKHCN · Demo theo vai trò",
+      "kind": "plain"
+    }
+  ],
+  "migratorVersion": "artifact-migrator (claude-design-backend ed667f7ac9c1)",
+  "createdAt": "2026-11-18T01:54:33.478Z",
+  "source": {
+    "v": 1,
+    "app": "claude-design",
+    "url": "https://claude.ai/design/p/a4193ea6-24d7-4149-9c17-9e206af2400c",
+    "projectId": "a4193ea6-24d7-4149-9c17-9e206af2400c",
+    "exportedAt": "2026-11-18T01:54:33.478Z"
+  },
+  "report": {
+    "itemsVersion": 2,
+    "pages": {
+      "total": 12,
+      "ok": 12,
+      "partial": 0,
+      "notMigrated": 0
+    },
+    "items": [],
+    "truncated": 0,
+    "truncatedLeftOut": 0
+  }
+}
