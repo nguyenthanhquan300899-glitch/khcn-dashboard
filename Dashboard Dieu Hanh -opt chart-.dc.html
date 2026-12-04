@@ -118,8 +118,9 @@ main[data-screen-label]{animation:vtIn .36s cubic-bezier(.2,.7,.2,1) backwards}
         <div style="background:#fff;border-radius:12px;box-shadow:0 10px 30px rgba(120,20,25,0.10);padding:20px;display:flex;flex-direction:column;gap:18px">
           <div style="display:flex;align-items:flex-end;gap:14px;padding-bottom:14px;border-bottom:1px solid #F0E9E9;flex-wrap:wrap">
             <span style="font-size:34px;line-height:0.9;font-weight:300;color:#1F65EE">{{ zh.dec.no }}</span>
-            <div style="display:flex;flex-direction:column;gap:4px;flex:1;min-width:0"><h2 style="margin:0;font-size:22px;font-weight:600;line-height:1.1">{{ zh.dec.title }}</h2><span style="font-size:13px;color:#7A6F6F">{{ dec.head }}</span></div>
+            <div style="display:flex;flex-direction:column;gap:4px;flex:0 0 auto"><h2 style="margin:0;font-size:22px;font-weight:600;line-height:1.1;white-space:nowrap">{{ zh.dec.title }}</h2><span style="font-size:13px;color:#7A6F6F;white-space:nowrap">{{ dec.head }}</span></div>
             <div style="display:flex;padding:2px;border-radius:10px;background:#F3F0F0;gap:2px"><sc-for list="{{ dec.kpiTabs }}" as="t"><button type="button" onClick="{{ t.go }}" style="height:28px;border:0;border-radius:8px;padding:0 12px;font-family:inherit;font-size:12px;font-weight:600;cursor:pointer;background:{{ t.bg }};color:{{ t.fg }};box-shadow:{{ t.sh }}">{{ t.l }}</button></sc-for></div>
+            <span style="flex:1"></span>
             <span style="font-size:13px;color:#7A6F6F">{{ dec.sub }}</span>
             <span title="Tên dự án, nơi đang chờ, hạn xử lý và nơi chuyển tới sau khi xử lý là dữ liệu giả lập. Chuỗi cấp theo góp ý ngày 25/11/2026." style="font-size:11px;font-weight:600;color:#8A5A00;background:#FFF4D6;border-radius:6px;padding:3px 8px;cursor:help">Giả lập dữ liệu</span>
           </div>
